@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="#121212">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calibration"
+            android:textColor="@android:color/white"
+            android:textSize="24sp"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Play a steady sound (e.g. white noise)\n2. Measure it with a flat/unweighted SPL meter\n3. Enter the reference reading below\n\nNote: calibrate against dB SPL (Z-weighted),\nnot dB(A) or dB(C)"
+            android:textColor="#AAAAAA"
+            android:textSize="14sp"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginBottom="32dp"/>
+
+        <TextView
+            android:id="@+id/tvMeasuredDb"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="App reads: -- dB"
+            android:textColor="#00FF88"
+            android:textSize="22sp"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reference SPL meter reading (dB SPL):"
+            android:textColor="@android:color/white"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etReferenceDb"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. 65.0"
+            android:inputType="numberDecimal"
+            android:textColor="@android:color/white"
+            android:textColorHint="#666666"
+            android:backgroundTint="#444444"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnSaveCalibration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Calibration"
+            android:backgroundTint="#00AA55"/>
+
+        <Button
+            android:id="@+id/btnResetCalibration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reset Calibration"
+            android:backgroundTint="#AA3333"
+            android:layout_marginTop="12dp"/>
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
